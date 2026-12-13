@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\caption{Accuracy on clean data under P3, the protocol in which every method is tuned on the same inner folds. Each value is the mean over 50 outer folds (five repetitions of ten-fold cross-validation). The best value in each row is in bold. Column abbreviations: VW, VW-KNN; Dist., Distance-KNN; Kern., Kernel-KNN; LC-F, LCKNN-F; LC-A, LCKNN-A. Ranks are computed within each dataset, 1 being best}\label{tab:acc_clean}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrrrr}
+\toprule%
+Dataset & KNN & VW & Dist. & Kern. & LMNN & NCA & LC-F & LC-A \\
+\midrule
+Breast Cancer & 0.9652 & 0.9649 & \textbf{0.9663} & 0.9656 & 0.9631 & 0.9638 & 0.9659 & 0.9652 \\
+Circles & 0.9958 & 0.9953 & \textbf{0.9960} & 0.9958 & 0.9955 & 0.9900 & 0.9947 & \textbf{0.9960} \\
+Diabetes & 0.7434 & 0.7414 & \textbf{0.7515} & 0.7492 & 0.7457 & 0.7378 & 0.7435 & 0.7466 \\
+Digits & 0.9769 & 0.9781 & 0.9748 & 0.9752 & \textbf{0.9869} & 0.9816 & 0.9775 & 0.9775 \\
+Disease & 0.6761 & \textbf{0.7948} & 0.7741 & 0.7593 & 0.6687 & 0.7031 & 0.7506 & 0.7524 \\
+Glass Identification & 0.6855 & 0.6901 & \textbf{0.7086} & 0.7030 & 0.6697 & 0.6868 & 0.7042 & 0.6920 \\
+Heart Disease & 0.5828 & 0.5623 & \textbf{0.5854} & 0.5814 & 0.5782 & 0.5562 & 0.5814 & 0.5749 \\
+Ionosphere & 0.8468 & 0.8331 & 0.8713 & 0.8731 & \textbf{0.8884} & 0.8810 & 0.8457 & 0.8468 \\
+Lung Cancer & 0.9003 & 0.9068 & 0.9100 & 0.9067 & \textbf{0.9113} & 0.8925 & 0.9080 & 0.9022 \\
+Moons & 0.9920 & 0.9930 & 0.9918 & 0.9920 & \textbf{0.9938} & 0.9912 & 0.9925 & 0.9920 \\
+Sonar & 0.8458 & 0.8275 & 0.8546 & 0.8586 & 0.8470 & \textbf{0.8718} & 0.8428 & 0.8458 \\
+Synthetic-Distance & 0.9996 & 0.9996 & 0.9996 & 0.9996 & 0.9998 & \textbf{1.0000} & 0.9996 & 0.9996 \\
+Synthetic-HighDim & 0.8842 & 0.8788 & 0.8880 & 0.8900 & 0.8952 & \textbf{0.9174} & 0.8814 & 0.8844 \\
+Synthetic-Noisy & 0.7840 & 0.7802 & 0.7868 & 0.7832 & 0.7828 & \textbf{0.7966} & 0.7838 & 0.7848 \\
+Synthetic-Overlap & 0.9444 & \textbf{0.9482} & 0.9446 & 0.9444 & 0.9452 & 0.9392 & 0.9436 & 0.9432 \\
+Titanic & 0.8009 & \textbf{0.8135} & 0.8045 & 0.8041 & 0.8011 & 0.8032 & 0.8110 & 0.8108 \\
+\midrule
+Mean & 0.8515 & 0.8567 & \textbf{0.8630} & 0.8613 & 0.8545 & 0.8570 & 0.8579 & 0.8571 \\
+Mean rank & 5.44 & 5.03 & \textbf{3.12} & 3.97 & 4.12 & 5.06 & 4.66 & 4.59 \\
+\botrule
+\end{tabular*}
+\end{table}

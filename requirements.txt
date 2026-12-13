@@ -1,0 +1,35 @@
+# LCKNN environment
+#
+# Install with ./setup.sh, which builds .venv from this file and checks it.
+# run.sh, check_kaggle.py and check_uci.py then use .venv automatically.
+#
+# -------------------------------------------------------------------------
+# Why scikit-learn is pinned
+#
+# metric-learn 0.7.0, the source of LMNN and NCA here, calls
+# sklearn.utils.check_X_y(force_all_finite=...). scikit-learn renamed that
+# argument in 1.6 and removed the old name in 1.8. The pipeline translates
+# the keyword at start-up, but the pin keeps the environment identical to
+# the one that produced the stored results. setup.sh fits LMNN and NCA as a
+# self-test, so a broken pairing is caught before a long run starts.
+# -------------------------------------------------------------------------
+scikit-learn==1.7.2
+metric-learn==0.7.0
+
+# Floors, not exact pins, so the environment builds on current Python
+# releases. setup.sh records the resolved versions in docs/ENVIRONMENT.txt.
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.7
+openpyxl>=3.1
+
+# Dataset retrieval (full run only)
+ucimlrepo>=0.0.7
+kagglehub>=0.3
+
+# Certificate bundle for the UCI downloads. ucimlrepo reads its CSV with a
+# plain pandas.read_csv(url), which uses the system certificate store; on a
+# Python whose store was never populated that read fails. The pipeline points
+# SSL_CERT_FILE at this bundle at start-up.
+certifi>=2023.7.22

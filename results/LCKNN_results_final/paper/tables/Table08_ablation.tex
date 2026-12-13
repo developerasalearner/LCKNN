@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\caption{Component ablation. Each row switches on the listed factors of Equation~\eqref{eq:weight} and sets the others to one. For each fold, $k$ is chosen once with all factors on and then held fixed. Values are mean accuracy over 16 datasets and 30 outer folds (three repetitions); noise is added after standardisation. The best value in each column is in bold}\label{tab:ablation}
+\normalsize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrr}
+\toprule%
+ & \multicolumn{2}{c}{LCKNN-F} & \multicolumn{2}{c}{LCKNN-A} \\\cmidrule{2-3}\cmidrule{4-5}
+Factors used & Clean & Noisy & Clean & Noisy \\
+\midrule
+None (plain vote) & 0.8518 & 0.8499 & 0.8522 & 0.8491 \\
+$C$ & 0.8512 & 0.8495 & 0.8517 & 0.8493 \\
+$O$ & 0.8525 & 0.8512 & 0.8525 & \textbf{0.8498} \\
+$d$ & 0.8590 & 0.8548 & \textbf{0.8584} & 0.8496 \\
+$C+O$ & 0.8522 & 0.8507 & 0.8519 & 0.8492 \\
+$C+d$ & 0.8593 & 0.8535 & 0.8576 & 0.8492 \\
+$O+d$ & 0.8592 & \textbf{0.8549} & 0.8581 & 0.8498 \\
+$C+O+d$ (full rule) & \textbf{0.8594} & 0.8542 & 0.8577 & 0.8496 \\
+\botrule
+\end{tabular*}
+\end{table}

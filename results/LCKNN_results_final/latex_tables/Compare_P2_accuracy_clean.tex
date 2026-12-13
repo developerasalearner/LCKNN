@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{Wilcoxon signed-rank tests under protocol P2, clean condition, pooled over 5 seeds. Holm adjustment over the six baseline comparisons per variant. $\delta$ is Cliff's delta.}
+\label{tab:p2_clean}
+\begin{tabular}{llrrrrrl}
+\toprule
+Reference & Baseline & W/T/L & Diff. & 95\% CI & $\delta$ & $p_{\mathrm{Holm}}$ & \\
+\midrule
+LCKNN-F & KNN & 201/452/147 & +0.0064 & [+0.0040, +0.0091] & +0.068 & 0.0003 & *** \\
+LCKNN-F & VW-KNN & 199/413/188 & +0.0012 & [-0.0010, +0.0034] & +0.014 & 0.1979 & n.s. \\
+LCKNN-F & Distance-KNN & 166/403/231 & -0.0036 & [-0.0055, -0.0017] & -0.081 & 0.0004 & *** \\
+LCKNN-F & Kernel-KNN & 232/345/223 & -0.0004 & [-0.0029, +0.0021] & +0.011 & 1.0000 & n.s. \\
+LCKNN-F & LMNN & 255/274/271 & +0.0034 & [-0.0001, +0.0068] & -0.020 & 1.0000 & n.s. \\
+LCKNN-F & NCA & 271/233/296 & +0.0009 & [-0.0026, +0.0045] & -0.031 & 1.0000 & n.s. \\
+LCKNN-A & KNN & 128/607/65 & +0.0057 & [+0.0036, +0.0078] & +0.079 & 0.0000 & *** \\
+LCKNN-A & VW-KNN & 208/395/197 & +0.0004 & [-0.0016, +0.0026] & +0.014 & 1.0000 & n.s. \\
+LCKNN-A & Distance-KNN & 148/419/233 & -0.0044 & [-0.0065, -0.0023] & -0.106 & 0.0001 & *** \\
+LCKNN-A & Kernel-KNN & 223/352/225 & -0.0012 & [-0.0037, +0.0014] & -0.003 & 1.0000 & n.s. \\
+LCKNN-A & LMNN & 235/292/273 & +0.0026 & [-0.0007, +0.0061] & -0.048 & 1.0000 & n.s. \\
+LCKNN-A & NCA & 259/242/299 & +0.0001 & [-0.0033, +0.0035] & -0.050 & 1.0000 & n.s. \\
+\midrule
+\multicolumn{8}{l}{\textit{Head-to-head, unadjusted:}} \\
+LCKNN-F & LCKNN-A (head-to-head) & 149/509/142 & +0.0008 & [-0.0008, +0.0023] & +0.009 & -- & n.s. \\
+\bottomrule
+\end{tabular}
+\end{table}

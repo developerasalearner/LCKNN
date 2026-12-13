@@ -1,0 +1,40 @@
+\begin{table}[htbp]
+\caption{Paired comparisons under P3. $\Delta$ is the mean accuracy difference over the 800 outer folds (reference method minus baseline). $\delta$ is Cliff's delta on the paired differences, over folds or over the 16 dataset means. W/T/L counts the datasets on which the reference method wins, ties (difference below $10^{-4}$) or loses. $p$ values are from the Wilcoxon signed-rank test with Holm correction over the six baselines}\label{tab:pairwise}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule%
+ & \multicolumn{3}{c}{Fold level ($n=800$)} & \multicolumn{3}{c}{Dataset level ($n=16$)} \\\cmidrule{2-4}\cmidrule{5-7}
+Baseline & $\Delta$ & $\delta$ & $p_{\text{Holm}}$ & W/T/L & $\delta$ & $p_{\text{Holm}}$ \\
+\midrule
+\multicolumn{7}{l}{\textit{LCKNN-F, clean}} \\
+\quad KNN & +0.0064 & +0.068 & $<$0.001 & 7/2/7 & +0.062 & 1.000 \\
+\quad VW-KNN & +0.0012 & +0.014 & 0.151 & 9/1/6 & +0.188 & 1.000 \\
+\quad Distance-KNN & $-$0.0051 & $-$0.089 & $<$0.001 & 3/1/12 & $-$0.562 & 0.102 \\
+\quad Kernel-KNN & $-$0.0034 & $-$0.048 & 0.030 & 7/2/7 & $-$0.062 & 1.000 \\
+\quad LMNN & +0.0034 & $-$0.020 & 0.806 & 6/0/10 & $-$0.250 & 1.000 \\
+\quad NCA & +0.0009 & $-$0.031 & 0.806 & 10/0/6 & +0.250 & 1.000 \\
+\multicolumn{7}{l}{\textit{LCKNN-A, clean}} \\
+\quad KNN & +0.0057 & +0.079 & $<$0.001 & 9/5/2 & +0.438 & 0.365 \\
+\quad VW-KNN & +0.0004 & +0.014 & 1.000 & 9/1/6 & +0.188 & 1.000 \\
+\quad Distance-KNN & $-$0.0059 & $-$0.106 & $<$0.001 & 3/2/11 & $-$0.500 & 0.094 \\
+\quad Kernel-KNN & $-$0.0042 & $-$0.066 & 0.003 & 4/2/10 & $-$0.375 & 0.207 \\
+\quad LMNN & +0.0026 & $-$0.048 & 1.000 & 7/0/9 & $-$0.125 & 1.000 \\
+\quad NCA & +0.0001 & $-$0.050 & 1.000 & 10/0/6 & +0.250 & 1.000 \\
+\midrule
+\multicolumn{7}{l}{\textit{LCKNN-F, noisy, $\sigma=0.1$}} \\
+\quad KNN & +0.0047 & +0.086 & $<$0.001 & 9/4/3 & +0.312 & 0.232 \\
+\quad VW-KNN & +0.0053 & +0.110 & $<$0.001 & 12/2/2 & +0.688 & 0.016 \\
+\quad Distance-KNN & $-$0.0042 & $-$0.013 & 0.041 & 7/2/7 & +0.000 & 1.000 \\
+\quad Kernel-KNN & $-$0.0037 & $-$0.021 & 0.075 & 7/2/7 & $-$0.062 & 1.000 \\
+\quad LMNN & +0.0007 & $-$0.028 & 1.000 & 9/1/6 & +0.188 & 1.000 \\
+\quad NCA & $-$0.0005 & $-$0.029 & 1.000 & 8/1/7 & +0.062 & 1.000 \\
+\multicolumn{7}{l}{\textit{LCKNN-A, noisy, $\sigma=0.1$}} \\
+\quad KNN & +0.0006 & +0.022 & 0.266 & 6/5/5 & +0.062 & 0.858 \\
+\quad VW-KNN & +0.0012 & +0.049 & 0.192 & 10/1/5 & +0.312 & 0.846 \\
+\quad Distance-KNN & $-$0.0083 & $-$0.071 & $<$0.001 & 6/1/9 & $-$0.188 & 0.365 \\
+\quad Kernel-KNN & $-$0.0079 & $-$0.081 & $<$0.001 & 6/2/8 & $-$0.125 & 0.545 \\
+\quad LMNN & $-$0.0035 & $-$0.081 & 0.035 & 7/1/8 & $-$0.062 & 0.858 \\
+\quad NCA & $-$0.0046 & $-$0.091 & 0.035 & 8/1/7 & +0.062 & 0.858 \\
+\botrule
+\end{tabular*}
+\end{table}

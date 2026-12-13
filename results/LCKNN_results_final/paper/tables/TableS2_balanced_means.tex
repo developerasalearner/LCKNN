@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\caption{Mean balanced accuracy over the sixteen datasets under the three protocols (800 outer folds per value).}\label{tab:s_means_BalancedAcc}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule%
+ & \multicolumn{3}{c}{Clean} & \multicolumn{3}{c}{Noisy, $\sigma=0.1$} \\\cmidrule{2-4}\cmidrule{5-7}
+Method & P1 & P2 & P3 & P1 & P2 & P3 \\
+\midrule
+KNN & 0.7996 & 0.8086 & 0.8086 & 0.7989 & 0.8047 & 0.8047 \\
+VW-KNN & 0.8079 & 0.8138 & 0.8138 & 0.8013 & 0.8034 & 0.8034 \\
+Distance-KNN & 0.8222 & 0.8238 & 0.8247 & 0.8158 & 0.8167 & 0.8178 \\
+Kernel-KNN & 0.8205 & 0.8238 & 0.8240 & 0.8178 & 0.8197 & 0.8180 \\
+LMNN & 0.8124 & 0.8139 & 0.8139 & 0.8096 & 0.8135 & 0.8135 \\
+NCA & 0.8104 & 0.8138 & 0.8138 & 0.8061 & 0.8110 & 0.8110 \\
+LCKNN-F & 0.8187 & 0.8187 & 0.8187 & 0.8124 & 0.8124 & 0.8124 \\
+LCKNN-A & 0.8160 & 0.8160 & 0.8160 & 0.8075 & 0.8075 & 0.8075 \\
+\bottomrule
+\end{tabular*}
+\end{table}

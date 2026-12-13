@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\caption{Accuracy under feature noise ($\sigma=0.1$, added after standardisation) under P3. Layout and abbreviations as in Table~\ref{tab:acc_clean}}\label{tab:acc_noisy}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrrrr}
+\toprule%
+Dataset & KNN & VW & Dist. & Kern. & LMNN & NCA & LC-F & LC-A \\
+\midrule
+Breast Cancer & \textbf{0.9656} & 0.9599 & \textbf{0.9656} & 0.9652 & 0.9638 & 0.9652 & 0.9641 & \textbf{0.9656} \\
+Circles & 0.9858 & 0.9853 & 0.9855 & 0.9858 & \textbf{0.9860} & 0.9838 & 0.9858 & 0.9858 \\
+Diabetes & 0.7411 & 0.7442 & 0.7393 & 0.7364 & 0.7369 & \textbf{0.7484} & 0.7482 & 0.7383 \\
+Digits & 0.9755 & 0.9771 & 0.9743 & 0.9752 & \textbf{0.9863} & 0.9812 & 0.9760 & 0.9763 \\
+Disease & 0.6790 & 0.7140 & \textbf{0.7650} & 0.7479 & 0.6825 & 0.6961 & 0.7225 & 0.6819 \\
+Glass Identification & 0.6703 & 0.6715 & 0.6842 & 0.6834 & 0.6518 & 0.6730 & \textbf{0.6853} & 0.6761 \\
+Heart Disease & 0.5827 & 0.5807 & \textbf{0.5852} & 0.5826 & 0.5820 & 0.5577 & 0.5826 & 0.5814 \\
+Ionosphere & 0.8423 & 0.8348 & 0.8702 & 0.8759 & \textbf{0.8913} & 0.8690 & 0.8417 & 0.8417 \\
+Lung Cancer & 0.9015 & 0.8970 & 0.9067 & 0.9035 & \textbf{0.9151} & 0.8932 & 0.9061 & 0.9041 \\
+Moons & 0.9825 & \textbf{0.9835} & 0.9828 & 0.9825 & 0.9823 & 0.9812 & 0.9828 & 0.9825 \\
+Sonar & 0.8422 & 0.8190 & 0.8481 & 0.8567 & 0.8490 & \textbf{0.8747} & 0.8432 & 0.8422 \\
+Synthetic-Distance & \textbf{0.9998} & \textbf{0.9998} & 0.9996 & 0.9994 & \textbf{0.9998} & \textbf{0.9998} & \textbf{0.9998} & \textbf{0.9998} \\
+Synthetic-HighDim & 0.8774 & 0.8702 & 0.8814 & 0.8830 & 0.8924 & \textbf{0.9070} & 0.8796 & 0.8770 \\
+Synthetic-Noisy & 0.7806 & 0.7774 & 0.7806 & 0.7810 & 0.7746 & \textbf{0.7978} & 0.7806 & 0.7814 \\
+Synthetic-Overlap & 0.9432 & 0.9412 & 0.9422 & \textbf{0.9434} & 0.9418 & 0.9364 & 0.9426 & 0.9430 \\
+Titanic & 0.8056 & \textbf{0.8097} & 0.8070 & 0.8086 & 0.8045 & 0.7933 & \textbf{0.8097} & 0.8074 \\
+\midrule
+Mean & 0.8484 & 0.8478 & \textbf{0.8574} & 0.8569 & 0.8525 & 0.8536 & 0.8532 & 0.8490 \\
+Mean rank & 4.84 & 5.59 & 3.91 & 3.97 & 4.59 & 4.72 & \textbf{3.78} & 4.59 \\
+\botrule
+\end{tabular*}
+\end{table}

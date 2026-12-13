@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\caption{LCKNN-F against each baseline under label corruption, at the dataset level ($n=16$). W/T/L and $\Delta$ as in Table~\ref{tab:pairwise}; $p$ values are from the Wilcoxon signed-rank test with Holm correction over the six baselines at each $\rho$}\label{tab:labelnoise_tests}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrrrrr}
+\toprule%
+ & \multicolumn{3}{c}{$\rho=0.05$} & \multicolumn{3}{c}{$\rho=0.10$} & \multicolumn{3}{c}{$\rho=0.20$} \\\cmidrule{2-4}\cmidrule{5-7}\cmidrule{8-10}
+Baseline & W/T/L & $\Delta$ & $p_{\text{Holm}}$ & W/T/L & $\Delta$ & $p_{\text{Holm}}$ & W/T/L & $\Delta$ & $p_{\text{Holm}}$ \\
+\midrule
+KNN & 10/2/4 & +0.0071 & 0.152 & 9/0/7 & +0.0050 & 0.462 & 14/0/2 & +0.0044 & 0.025 \\
+VW-KNN & 11/0/5 & +0.0015 & 0.214 & 12/0/4 & $-$0.0003 & 0.145 & 10/0/6 & +0.0002 & 1.000 \\
+Distance-KNN & 6/1/9 & $-$0.0041 & 0.214 & 9/0/7 & $-$0.0022 & 0.900 & 9/0/7 & +0.0013 & 1.000 \\
+Kernel-KNN & 12/2/2 & +0.0046 & 0.214 & 10/0/6 & +0.0110 & 0.250 & 11/0/5 & +0.0282 & 0.075 \\
+LMNN & 13/1/2 & +0.0097 & 0.079 & 13/0/3 & +0.0097 & 0.031 & 14/1/1 & +0.0079 & 0.023 \\
+NCA & 12/0/4 & +0.0083 & 0.214 & 14/0/2 & +0.0087 & 0.025 & 16/0/0 & +0.0295 & $<$0.001 \\
+\botrule
+\end{tabular*}
+\end{table}

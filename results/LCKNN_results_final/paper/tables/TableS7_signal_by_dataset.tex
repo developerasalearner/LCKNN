@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\caption{Signal quality per dataset under 20\% label corruption (seed 42, P2). Pairs: training-point--fold pairs seen as neighbours; Corr.: share with a corrupted label; $\bar C$: mean credibility of corrupted and correct points; AUC of low credibility ($C$) and low overlap ($O$) for flagging corrupted points; Preds: predictions with at least one corrupted neighbour; last three columns: vote share (\%) of corrupted neighbours under the plain vote, inverse-distance weights and capped LCKNN-F weights.}\label{tab:s_signal}
+\scriptsize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrrrrrr}
+\toprule%
+ & & & \multicolumn{2}{c}{$\bar C$} & \multicolumn{2}{c}{AUC} & & \multicolumn{3}{c}{Vote share (\%)} \\\cmidrule{4-5}\cmidrule{6-7}\cmidrule{9-11}
+Dataset & Pairs & Corr. (\%) & corr. & correct & $C$ & $O$ & Preds & plain & $1/d$ & LC-F \\
+\midrule
+Breast Cancer & 3732 & 21.0 & 0.24 & 0.75 & 0.978 & 0.494 & 552 & 21.4 & 21.4 & 16.5 \\
+Circles & 6160 & 20.0 & 0.21 & 0.79 & 1.000 & 0.484 & 787 & 19.6 & 19.9 & 15.2 \\
+Diabetes & 4941 & 20.2 & 0.40 & 0.62 & 0.791 & 0.511 & 729 & 20.5 & 20.4 & 18.5 \\
+Digits & 7351 & 23.0 & 0.03 & 0.76 & 0.998 & 0.500 & 1436 & 25.1 & 25.1 & 17.3 \\
+Disease & 1203 & 23.4 & 0.44 & 0.56 & 0.656 & 0.471 & 245 & 29.8 & 30.9 & 28.8 \\
+Glass Identification & 743 & 24.2 & 0.11 & 0.52 & 0.884 & 0.517 & 151 & 28.1 & 27.1 & 23.0 \\
+Heart Disease & 1709 & 21.1 & 0.13 & 0.43 & 0.835 & 0.474 & 271 & 23.1 & 23.2 & 19.5 \\
+Ionosphere & 1217 & 22.8 & 0.26 & 0.73 & 0.930 & 0.496 & 273 & 26.9 & 26.9 & 22.2 \\
+Lung Cancer & 2006 & 21.2 & 0.29 & 0.72 & 0.933 & 0.475 & 289 & 22.2 & 23.1 & 19.2 \\
+Moons & 5907 & 20.3 & 0.22 & 0.79 & 0.995 & 0.494 & 779 & 20.3 & 20.7 & 15.8 \\
+Sonar & 768 & 22.5 & 0.35 & 0.60 & 0.833 & 0.503 & 141 & 25.4 & 25.5 & 22.4 \\
+Synthetic-Distance & 5953 & 20.5 & 0.20 & 0.80 & 1.000 & 0.496 & 947 & 21.7 & 21.7 & 16.1 \\
+Synthetic-HighDim & 6549 & 20.2 & 0.34 & 0.67 & 0.921 & 0.491 & 988 & 20.8 & 20.8 & 17.6 \\
+Synthetic-Noisy & 6159 & 20.2 & 0.39 & 0.61 & 0.814 & 0.508 & 948 & 20.6 & 20.6 & 18.6 \\
+Synthetic-Overlap & 7643 & 19.8 & 0.25 & 0.75 & 0.972 & 0.503 & 984 & 20.2 & 19.9 & 16.0 \\
+Titanic & 6795 & 20.1 & 0.37 & 0.64 & 0.844 & 0.497 & 880 & 20.1 & 20.8 & 18.4 \\
+\bottomrule
+\end{tabular*}
+\end{table}

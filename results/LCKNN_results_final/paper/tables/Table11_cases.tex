@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\caption{Three predictions with every neighbour's contribution under LCKNN-F (seed 42, P2). $d$ is the distance to the query, $C$ the credibility and $O$ the overlap of the neighbour; $\tilde w$ is the raw weight of Equation~\eqref{eq:weight}, $w$ the weight after the cap of Equation~\eqref{eq:cap}, and Share the neighbour's fraction of the total vote. In case (a) a dagger marks a training label that was corrupted}\label{tab:cases}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}rlrrrrrr}
+\toprule%
+Rank & Label & $d$ & $C$ & $O$ & $\tilde w$ & $w$ & Share \\
+\midrule
+\multicolumn{8}{l}{\textit{(a) Digits, 20\% of training labels corrupted; true class 5}} \\
+1 & 2$^{\dagger}$ & 5.562 & 0.000 & 0.286 & 0.231 & 0.231 & 0.141 \\
+2 & 5 & 6.064 & 0.857 & 0.000 & 0.306 & 0.306 & 0.187 \\
+3 & 8$^{\dagger}$ & 6.276 & 0.143 & 0.143 & 0.208 & 0.208 & 0.127 \\
+4 & 5 & 6.452 & 0.714 & 0.143 & 0.304 & 0.304 & 0.185 \\
+5 & 1$^{\dagger}$ & 6.612 & 0.000 & 0.000 & 0.151 & 0.151 & 0.092 \\
+6 & 1$^{\dagger}$ & 6.677 & 0.000 & 0.143 & 0.171 & 0.171 & 0.104 \\
+7 & 3 & 6.894 & 0.857 & 0.000 & 0.269 & 0.269 & 0.164 \\
+\midrule
+\multicolumn{8}{l}{\textit{(b) Glass Identification, clean labels; true class 1}} \\
+1 & 1 & 0.442 & 0.200 & 0.800 & 4.885 & 1.708 & 0.418 \\
+2 & 1 & 2.423 & 0.600 & 0.400 & 0.925 & 0.925 & 0.226 \\
+3 & 3 & 3.794 & 0.800 & 0.200 & 0.569 & 0.569 & 0.139 \\
+4 & 3 & 3.903 & 0.800 & 0.200 & 0.553 & 0.553 & 0.135 \\
+5 & 3 & 4.248 & 0.400 & 0.000 & 0.330 & 0.330 & 0.081 \\
+\midrule
+\multicolumn{8}{l}{\textit{(c) Lung Cancer, clean labels; true class 1}} \\
+1 & 0 & 0.364 & 0.000 & 0.000 & 2.747 & 2.747 & 0.594 \\
+2 & 1 & 2.841 & 1.000 & 0.333 & 0.939 & 0.939 & 0.203 \\
+3 & 1 & 2.841 & 1.000 & 0.333 & 0.939 & 0.939 & 0.203 \\
+\botrule
+\end{tabular*}
+\end{table}

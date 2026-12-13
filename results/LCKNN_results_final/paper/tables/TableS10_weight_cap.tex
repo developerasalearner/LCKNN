@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\caption{Accuracy per dataset with and without the weight cap ($\kappa=3$), clean data, two repetitions (20 outer folds per value).}\label{tab:s_cap}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule%
+ & \multicolumn{3}{c}{LCKNN-F} & \multicolumn{3}{c}{LCKNN-A} \\\cmidrule{2-4}\cmidrule{5-7}
+Dataset & Uncapped & Capped & Change & Uncapped & Capped & Change \\
+\midrule
+Breast Cancer & 0.9693 & 0.9693 & +0.0000 & 0.9684 & 0.9684 & +0.0000 \\
+Circles & 0.9944 & 0.9944 & +0.0000 & 0.9950 & 0.9950 & +0.0000 \\
+Diabetes & 0.7526 & 0.7526 & +0.0000 & 0.7565 & 0.7565 & +0.0000 \\
+Digits & 0.9775 & 0.9775 & +0.0000 & 0.9769 & 0.9769 & +0.0000 \\
+Disease & 0.8095 & 0.7722 & $-$0.0373 & 0.7708 & 0.7694 & $-$0.0015 \\
+Glass Identification & 0.7156 & 0.7180 & +0.0024 & 0.6991 & 0.6991 & +0.0000 \\
+Heart Disease & 0.5824 & 0.5824 & +0.0000 & 0.5791 & 0.5791 & +0.0000 \\
+Ionosphere & 0.8489 & 0.8489 & +0.0000 & 0.8475 & 0.8475 & +0.0000 \\
+Lung Cancer & 0.9062 & 0.9158 & +0.0096 & 0.9062 & 0.9062 & +0.0000 \\
+Moons & 0.9931 & 0.9931 & +0.0000 & 0.9919 & 0.9919 & +0.0000 \\
+Sonar & 0.8431 & 0.8431 & +0.0000 & 0.8506 & 0.8506 & +0.0000 \\
+Synthetic-Distance & 0.9995 & 0.9995 & +0.0000 & 0.9995 & 0.9995 & +0.0000 \\
+Synthetic-HighDim & 0.8855 & 0.8855 & +0.0000 & 0.8865 & 0.8865 & +0.0000 \\
+Synthetic-Noisy & 0.7830 & 0.7830 & +0.0000 & 0.7830 & 0.7830 & +0.0000 \\
+Synthetic-Overlap & 0.9460 & 0.9425 & $-$0.0035 & 0.9420 & 0.9420 & +0.0000 \\
+Titanic & 0.7974 & 0.8114 & +0.0140 & 0.8036 & 0.8086 & +0.0050 \\
+\bottomrule
+\end{tabular*}
+\end{table}

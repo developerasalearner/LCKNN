@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\caption{Results on the excluded dataset, \textsc{Statlog (Vehicle Silhouettes)}, on clean data under P1 and P2 (five repetitions of ten-fold cross-validation, so 100 fold runs per method): mean accuracy over the fold runs that completed, and the number of fold runs on which the method failed to fit}\label{tab:statlog}
+\normalsize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrr}
+\toprule%
+Method & Mean accuracy & Failed fold runs \\
+\midrule
+KNN & 0.7098 & 0 \\
+VW-KNN & 0.6997 & 0 \\
+Distance-KNN & 0.7126 & 0 \\
+Kernel-KNN & 0.7094 & 0 \\
+LMNN & 0.7812 & 90 \\
+NCA & 0.7502 & 0 \\
+LCKNN-F & 0.7007 & 0 \\
+LCKNN-A & 0.7009 & 0 \\
+\botrule
+\end{tabular*}
+\end{table}

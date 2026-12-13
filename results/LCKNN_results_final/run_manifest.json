@@ -1,0 +1,96 @@
+{
+  "generated": "20261212_223339",
+  "mode": "FULL",
+  "seeds": [
+    42,
+    7,
+    2024,
+    1337,
+    99
+  ],
+  "n_datasets": 16,
+  "datasets": [
+    "Breast Cancer",
+    "Circles",
+    "Diabetes",
+    "Digits",
+    "Disease",
+    "Glass Identification",
+    "Heart Disease",
+    "Ionosphere",
+    "Lung Cancer",
+    "Moons",
+    "Sonar",
+    "Synthetic-Distance",
+    "Synthetic-HighDim",
+    "Synthetic-Noisy",
+    "Synthetic-Overlap",
+    "Titanic"
+  ],
+  "n_splits": 10,
+  "inner_splits": 3,
+  "k_candidates": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    15,
+    21
+  ],
+  "gamma_grid": [
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "noise_main": [
+    0.0,
+    0.1
+  ],
+  "noise_sweep": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "noise_added": "after standardisation",
+  "scale_sizes": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000
+  ],
+  "bootstrap": 2000,
+  "metric_learn_available": true,
+  "sklearn_version": "1.7.2",
+  "label_flip": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "label_seeds": 3,
+  "weight_cap": true,
+  "kappa": 3.0,
+  "try_statlog": true,
+  "record_seed": 42,
+  "record_flip": 0.2,
+  "stages": {
+    "core": true,
+    "label_noise": true,
+    "ablation": true,
+    "clipping": true,
+    "noise_sweep": true,
+    "scalability": true,
+    "sensitivity": true,
+    "gamma_tuning": true,
+    "records": true
+  },
+  "provenance": "Stored results of the full run reported in the paper. The workbook, figures and tables were assembled from the stage results of that run by the same main() of lcknn_experiments.py; every fold-level number is the one the run produced. Feature noise was added after standardisation in every stage."
+}

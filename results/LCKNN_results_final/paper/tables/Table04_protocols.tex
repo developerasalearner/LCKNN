@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\caption{Mean accuracy over the sixteen datasets under the three protocols. Each value is a mean over 800 outer folds. LCKNN-F and LCKNN-A search $k$ under every protocol, so their values do not change; under P3 the six methods without a decay parameter are the same as under P2}\label{tab:protocols}
+\normalsize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule%
+ & \multicolumn{3}{c}{Clean} & \multicolumn{3}{c}{Noisy, $\sigma=0.1$} \\\cmidrule{2-4}\cmidrule{5-7}
+Method & P1 & P2 & P3 & P1 & P2 & P3 \\
+\midrule
+KNN & 0.8443 & 0.8515 & 0.8515 & 0.8427 & 0.8484 & 0.8484 \\
+VW-KNN & 0.8523 & 0.8567 & 0.8567 & 0.8462 & 0.8478 & 0.8478 \\
+Distance-KNN & 0.8580 & 0.8615 & 0.8630 & 0.8525 & 0.8551 & 0.8574 \\
+Kernel-KNN & 0.8549 & 0.8583 & 0.8613 & 0.8517 & 0.8543 & 0.8569 \\
+LMNN & 0.8516 & 0.8545 & 0.8545 & 0.8500 & 0.8525 & 0.8525 \\
+NCA & 0.8550 & 0.8570 & 0.8570 & 0.8508 & 0.8536 & 0.8536 \\
+LCKNN-F & 0.8579 & 0.8579 & 0.8579 & 0.8532 & 0.8532 & 0.8532 \\
+LCKNN-A & 0.8571 & 0.8571 & 0.8571 & 0.8490 & 0.8490 & 0.8490 \\
+\botrule
+\end{tabular*}
+\end{table}

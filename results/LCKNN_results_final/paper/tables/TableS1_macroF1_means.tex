@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\caption{Mean macro-averaged $F_1$ over the sixteen datasets under the three protocols (800 outer folds per value).}\label{tab:s_means_MacroF1}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule%
+ & \multicolumn{3}{c}{Clean} & \multicolumn{3}{c}{Noisy, $\sigma=0.1$} \\\cmidrule{2-4}\cmidrule{5-7}
+Method & P1 & P2 & P3 & P1 & P2 & P3 \\
+\midrule
+KNN & 0.7990 & 0.8088 & 0.8088 & 0.7991 & 0.8048 & 0.8048 \\
+VW-KNN & 0.8085 & 0.8143 & 0.8143 & 0.8018 & 0.8037 & 0.8037 \\
+Distance-KNN & 0.8220 & 0.8243 & 0.8251 & 0.8155 & 0.8168 & 0.8181 \\
+Kernel-KNN & 0.8201 & 0.8237 & 0.8238 & 0.8171 & 0.8195 & 0.8176 \\
+LMNN & 0.8120 & 0.8141 & 0.8141 & 0.8091 & 0.8132 & 0.8132 \\
+NCA & 0.8108 & 0.8136 & 0.8136 & 0.8059 & 0.8115 & 0.8115 \\
+LCKNN-F & 0.8187 & 0.8187 & 0.8187 & 0.8121 & 0.8121 & 0.8121 \\
+LCKNN-A & 0.8161 & 0.8161 & 0.8161 & 0.8077 & 0.8077 & 0.8077 \\
+\bottomrule
+\end{tabular*}
+\end{table}

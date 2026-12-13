@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{Macro-$F_1$ comparisons under protocol P2, noisy condition.}
+\label{tab:p2_macrof1_noisy}
+\begin{tabular}{llrrrrrl}
+\toprule
+Reference & Baseline & W/T/L & Diff. & 95\% CI & $\delta$ & $p_{\mathrm{Holm}}$ & \\
+\midrule
+LCKNN-F & KNN & 242/393/165 & +0.0074 & [+0.0044, +0.0106] & +0.099 & 0.0001 & *** \\
+LCKNN-F & VW-KNN & 273/351/176 & +0.0085 & [+0.0057, +0.0117] & +0.119 & 0.0000 & *** \\
+LCKNN-F & Distance-KNN & 217/331/252 & -0.0047 & [-0.0076, -0.0019] & -0.043 & 0.0161 & * \\
+LCKNN-F & Kernel-KNN & 268/243/289 & -0.0074 & [-0.0113, -0.0039] & -0.029 & 0.1030 & n.s. \\
+LCKNN-F & LMNN & 274/220/306 & -0.0011 & [-0.0053, +0.0031] & -0.041 & 0.4993 & n.s. \\
+LCKNN-F & NCA & 298/160/342 & +0.0007 & [-0.0036, +0.0052] & -0.055 & 0.4993 & n.s. \\
+LCKNN-A & KNN & 96/646/58 & +0.0030 & [+0.0011, +0.0051] & +0.049 & 0.0168 & * \\
+LCKNN-A & VW-KNN & 267/328/205 & +0.0040 & [+0.0013, +0.0069] & +0.075 & 0.0157 & * \\
+LCKNN-A & Distance-KNN & 166/369/265 & -0.0091 & [-0.0123, -0.0061] & -0.124 & 0.0000 & *** \\
+LCKNN-A & Kernel-KNN & 222/291/287 & -0.0118 & [-0.0159, -0.0081] & -0.084 & 0.0000 & *** \\
+LCKNN-A & LMNN & 255/231/314 & -0.0055 & [-0.0094, -0.0015] & -0.074 & 0.0168 & * \\
+LCKNN-A & NCA & 270/162/368 & -0.0038 & [-0.0081, +0.0010] & -0.124 & 0.0099 & ** \\
+\midrule
+\multicolumn{8}{l}{\textit{Head-to-head, unadjusted:}} \\
+LCKNN-F & LCKNN-A (head-to-head) & 209/434/157 & +0.0044 & [+0.0021, +0.0068] & +0.065 & -- & *** \\
+\bottomrule
+\end{tabular}
+\end{table}

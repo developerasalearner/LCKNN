@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\caption{Accuracy per dataset with 20\% of training labels corrupted (P2 settings, 30 outer folds per value). Best value in each row in bold.}\label{tab:s_label}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrrrr}
+\toprule%
+Dataset & KNN & VW & Dist. & Kern. & LMNN & NCA & LC-F & LC-A \\
+\midrule
+Breast Cancer & 0.9450 & \textbf{0.9514} & 0.9479 & 0.8999 & 0.9409 & 0.9163 & 0.9467 & 0.9473 \\
+Circles & 0.9913 & 0.9900 & 0.9917 & 0.9913 & 0.9904 & 0.9396 & \textbf{0.9933} & 0.9925 \\
+Diabetes & 0.7109 & 0.7126 & 0.7131 & 0.7157 & 0.7183 & 0.7139 & \textbf{0.7191} & 0.7179 \\
+Digits & 0.9672 & 0.9679 & 0.9610 & 0.8521 & 0.9520 & 0.9514 & \textbf{0.9712} & 0.9683 \\
+Disease & 0.6636 & \textbf{0.7254} & 0.7027 & 0.6798 & 0.6483 & 0.6484 & 0.6730 & 0.6730 \\
+Glass Identification & 0.6360 & 0.6579 & \textbf{0.6638} & 0.6637 & 0.6196 & 0.6310 & 0.6433 & 0.6468 \\
+Heart Disease & 0.5653 & 0.5728 & 0.5533 & 0.5161 & \textbf{0.5842} & 0.5291 & 0.5718 & 0.5718 \\
+Ionosphere & 0.8092 & 0.7997 & 0.8073 & \textbf{0.8244} & 0.7951 & 0.7817 & 0.7978 & 0.8102 \\
+Lung Cancer & 0.8694 & 0.8436 & 0.8351 & 0.7747 & 0.8706 & 0.8520 & \textbf{0.8770} & 0.8716 \\
+Moons & 0.9800 & 0.9792 & 0.9800 & 0.9800 & 0.9796 & 0.9596 & 0.9796 & \textbf{0.9804} \\
+Sonar & 0.7672 & 0.7642 & \textbf{0.7868} & 0.7518 & 0.7597 & 0.7627 & 0.7753 & 0.7671 \\
+Synthetic-Distance & 0.9947 & 0.9977 & 0.9943 & 0.9550 & 0.9950 & 0.9553 & \textbf{0.9983} & 0.9947 \\
+Synthetic-HighDim & 0.8503 & 0.8557 & 0.8550 & 0.7937 & 0.8460 & 0.7840 & \textbf{0.8600} & 0.8540 \\
+Synthetic-Noisy & 0.7473 & \textbf{0.7680} & 0.7500 & 0.7177 & 0.7497 & 0.7220 & 0.7583 & 0.7487 \\
+Synthetic-Overlap & 0.9350 & 0.9363 & 0.9350 & 0.9350 & 0.9347 & 0.9053 & \textbf{0.9373} & 0.9340 \\
+Titanic & 0.7924 & 0.7707 & \textbf{0.7980} & 0.7939 & 0.7853 & 0.7718 & 0.7935 & 0.7868 \\
+\bottomrule
+\end{tabular*}
+\end{table}
